@@ -1,0 +1,32 @@
+repository:
+  description: "Make agents think before they act with a concise Socratic self-Q&A."
+  homepage: "https://github.com/Hongyi3/socrates-skill-for-openclaw#readme"
+  topics:
+    - openclaw
+    - codex
+    - agent-skills
+    - ai-agents
+    - prompt-engineering
+    - multi-agent
+    - developer-tools
+  has_issues: true
+  has_projects: false
+  has_wiki: false
+  has_discussions: false
+
+labels:
+  - name: "bug"
+    color: "b91c1c"
+    description: "Something in the skill or docs is broken."
+  - name: "enhancement"
+    color: "0f766e"
+    description: "An improvement to the skill or repository."
+  - name: "use-case"
+    color: "0369a1"
+    description: "A real-world workflow that Socrates should support better."
+  - name: "docs"
+    color: "1d4ed8"
+    description: "Documentation-only improvements."
+  - name: "examples"
+    color: "7c3aed"
+    description: "Canonical example requests or updates."

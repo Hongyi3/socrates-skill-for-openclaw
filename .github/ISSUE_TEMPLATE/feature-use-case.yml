@@ -1,0 +1,33 @@
+name: Feature or use case
+description: Propose a new capability, runtime validation, or a missing real-world workflow.
+title: "[Use case] "
+labels: ["enhancement", "use-case"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you solving?
+      description: Describe the workflow where Socrates is helpful today but still incomplete.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: What should Socrates do better?
+      description: Focus on the smallest improvement that would unlock the workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Example prompt
+      description: Share a prompt that should trigger the improved behavior.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Community impact
+      options:
+        - Better first-time adoption
+        - Better day-to-day reliability
+        - Better delegation or multi-agent support
+        - Better compatibility with another runtime

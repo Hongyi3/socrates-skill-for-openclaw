@@ -1,11 +1,27 @@
 ---
 name: socrates
-description: Use when execution quality depends on better thinking before action, especially for plan creation, architecture choices, non-trivial coding, refactors, task decomposition, and delegating work to sub-agents. Run a concise Socratic self-Q&A to clarify the goal, expose unknowns, test risks, choose an approach, and define the next action before execution. Default to one round and open a second round only when risk, ambiguity, missing constraints, or competing approaches remain unresolved.
+description: Use when an agent is about to plan, choose an approach, do non-trivial coding, refactor, decompose work, or delegate and the quality of execution depends on exposing assumptions before acting. Run a concise Socratic self-Q&A to clarify the goal, surface unknowns, pressure-test risks, choose an approach, and define the next action. Default to one round and open a second round only when risk, ambiguity, missing constraints, or live tradeoffs remain unresolved.
 ---
 
 # Socrates
 
-Use this skill to think before acting. Improve plan quality, expose hidden assumptions, and tighten delegation without turning the response into a philosophical essay.
+Use this skill to think before acting. It should improve execution quality, not turn the response into abstract philosophy or slow every task down.
+
+## Quick Trigger Guide
+
+Use Socrates for:
+
+- plan creation and sequence design
+- architecture choices or risky implementation decisions
+- refactors with a non-trivial blast radius
+- delegation to one or more sub-agents
+
+Skip or compress Socrates for:
+
+- trivial chat
+- direct translation
+- formatting-only edits
+- fully specified micro-fixes with almost no rework risk
 
 ## Core Protocol
 

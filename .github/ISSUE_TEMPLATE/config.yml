@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the contribution guide
+    url: https://github.com/Hongyi3/socrates-skill-for-openclaw/blob/main/CONTRIBUTING.md
+    about: Start here if you want to contribute an improvement or example.
+  - name: Read the canonical examples
+    url: https://github.com/Hongyi3/socrates-skill-for-openclaw/tree/main/examples/canonical
+    about: Check whether the workflow is already documented before opening a request.

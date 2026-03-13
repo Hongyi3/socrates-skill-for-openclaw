@@ -1,0 +1,47 @@
+[
+  {
+    "id": "explicit-invocation",
+    "prompt": "Use $socrates to plan a refactor before coding.",
+    "expected_mode": "round-1",
+    "source": "examples/canonical/planning-refactor.md",
+    "expected_sections": ["Socratic Pass", "Action Plan"],
+    "forbidden_sections": [],
+    "notes": "Explicit non-trivial planning should run the protocol even if the task is otherwise clear."
+  },
+  {
+    "id": "implicit-invocation",
+    "prompt": "Pressure-test this API migration before you commit to the approach.",
+    "expected_mode": "round-1",
+    "source": "examples/canonical/planning-refactor.md",
+    "expected_sections": ["Socratic Pass", "Action Plan"],
+    "forbidden_sections": [],
+    "notes": "The wording should be strong enough for skill-aware tooling to infer Socrates without naming it."
+  },
+  {
+    "id": "round-2-trigger",
+    "prompt": "Use $socrates to choose between TTL caching and event-driven invalidation for a high-traffic endpoint when freshness requirements are still unclear.",
+    "expected_mode": "round-2",
+    "source": "socrates/references/examples.md",
+    "expected_sections": ["Socratic Pass", "Action Plan", "Round 2"],
+    "forbidden_sections": [],
+    "notes": "Round 2 should only appear because two live approaches remain unresolved after Round 1."
+  },
+  {
+    "id": "trivial-skip",
+    "prompt": "Translate this sentence to French.",
+    "expected_mode": "skip",
+    "source": "socrates/SKILL.md",
+    "expected_sections": [],
+    "forbidden_sections": ["Socratic Pass", "Action Plan", "Delegation Contract"],
+    "notes": "Trivial tasks should not trigger the full protocol."
+  },
+  {
+    "id": "delegation-contract",
+    "prompt": "Use $socrates before splitting this feature across a frontend agent and a backend agent.",
+    "expected_mode": "delegation",
+    "source": "examples/canonical/multi-agent-delegation.md",
+    "expected_sections": ["Socratic Pass", "Action Plan", "Delegation Contract"],
+    "forbidden_sections": [],
+    "notes": "Delegation scenarios must produce a concrete handoff contract."
+  }
+]

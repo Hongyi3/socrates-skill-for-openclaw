@@ -1,0 +1,29 @@
+name: Example request
+description: Ask for a new canonical example, failure case, or tutorial-style scenario.
+title: "[Example] "
+labels: ["docs", "examples"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario
+      description: What kind of planning, coding, or delegation example would be useful?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should the example prove?
+      description: Describe the behavior signal you want the example to make obvious.
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Draft prompt
+      description: If you already have a prompt, share it here.
+  - type: textarea
+    id: references
+    attributes:
+      label: Related references
+      description: Link any issue, PR, or external discussion that should inform the example.

@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a failure, regression, or mismatch between the docs and the actual behavior.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the failure and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt or scenario
+      description: Share the prompt, task, or workflow that triggered the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Include environment details such as OpenClaw, Codex, or another runtime.
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Contract mismatch
+      description: Which section, example, or eval expectation broke?
+      placeholder: README, canonical example, eval case, SKILL.md, openai.yaml
