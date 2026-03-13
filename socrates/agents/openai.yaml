@@ -1,0 +1,6 @@
+interface:
+  display_name: "Socrates"
+  short_description: "Socratic self-Q&A before important work"
+  default_prompt: "Use $socrates to run a concise self-Q&A before planning, coding, or delegating this task."
+policy:
+  allow_implicit_invocation: true
